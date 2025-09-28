@@ -2,7 +2,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 
 # Reemplaza con tus credenciales de PostgreSQL
-DATABASE_URL = "postgresql://postgres:1407@localhost:5432/colegio_cambridge" 
+DATABASE_URL = "postgresql://postgres:123@localhost:5432/colegio_cambridge" 
 
 engine = create_engine(DATABASE_URL)
 
